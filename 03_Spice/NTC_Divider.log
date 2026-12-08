@@ -1,0 +1,47 @@
+LTspice 24.1.10 for Windows
+Circuit: D:\Arquivos\Desenvolvimento_HW\Project_AHMU-01\03_Spice\NTC_Divider.net
+Start Time: Mon Dec  7 21:12:44 2026
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+.step rntc=2485
+.step rntc=3485
+.step rntc=4485
+.step rntc=5485
+.step rntc=6485
+.step rntc=7485
+.step rntc=8485
+.step rntc=9485
+.step rntc=10485
+.step rntc=11485
+.step rntc=12485
+.step rntc=13485
+.step rntc=14485
+.step rntc=15485
+.step rntc=16485
+.step rntc=17485
+.step rntc=18485
+.step rntc=19485
+.step rntc=20485
+.step rntc=21485
+.step rntc=22485
+.step rntc=23485
+.step rntc=24485
+.step rntc=25485
+.step rntc=26485
+.step rntc=27485
+.step rntc=28485
+.step rntc=29485
+.step rntc=30485
+.step rntc=31485
+.step rntc=32485
+.step rntc=33485
+.step rntc=33621
+Total elapsed time: 0.453 seconds.
+
+Files loaded:
+D:\Arquivos\Desenvolvimento_HW\Project_AHMU-01\03_Spice\NTC_Divider.net
+

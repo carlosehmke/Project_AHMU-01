@@ -1,0 +1,7 @@
+FMEA AHMU-01,,,,,,,
+ID ,Subsystem, Failure Mode, Potential Cause,Effect,Detection,Mitigation,Open Issues
+F-01,Temperature sensing,Open circuit,Broken connection,Invalid temperature measurement,ADC voltage outside the expected operating range,Generate diagnostic warning,Define detection thresholds and validate under component tolerances
+F-02,Temperature sensing,Short Circuit,Short Circuit with case,Invalid temperature measurement,ADC voltage outside the expected operating range,Generate diagnostic warning,Define detection thresholds and validate under component tolerances
+F-03,Power Supply,Low voltage of PDN,Incorrect behavior of Power Delivery System,Incorrect circuit opperation,3V3 power supply under the nominal value / threshold,Voltage supervision / control,Define detection thresholds and validate under component tolerances
+F-04,CAN Communication,CAN Communication dissable,Broken connection of CAN bus,Data does not reach the receptor,Fix value for temperature reading,Timeout or Interface diagnostics,Define detection thresholds and validate under component tolerances
+F-05,MCU,Microcontroler not responsive,Bootloader problems,Lack of updates from the measurements,Fix value for temperature reading,Watchdog,Define detection thresholds and validate under component tolerances
